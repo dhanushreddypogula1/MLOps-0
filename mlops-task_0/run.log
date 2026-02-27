@@ -1,0 +1,37 @@
+2026-02-27 08:59:56,120 - INFO - Job started
+2026-02-27 08:59:56,121 - ERROR - Job failed: argument of type 'NoneType' is not a container or iterable
+2026-02-27 09:03:25,830 - INFO - Job started
+2026-02-27 09:03:25,831 - ERROR - Job failed: argument of type 'NoneType' is not a container or iterable
+2026-02-27 09:03:57,511 - INFO - Job started
+2026-02-27 09:03:57,512 - ERROR - Job failed: argument of type 'NoneType' is not a container or iterable
+2026-02-27 09:13:40,150 - INFO - Job started
+2026-02-27 09:13:40,151 - INFO - Config validated: seed=42, window=5, version=v1
+2026-02-27 09:13:40,163 - ERROR - Job failed: Missing required column: close
+2026-02-27 09:19:42,284 - INFO - Job started
+2026-02-27 09:19:42,286 - INFO - Config validated: seed=42, window=5, version=v1
+2026-02-27 09:19:42,326 - ERROR - Job failed: Missing required column: Close
+2026-02-27 09:20:48,642 - INFO - Job started
+2026-02-27 09:20:48,643 - INFO - Config validated: seed=42, window=5, version=v1
+2026-02-27 09:20:48,656 - ERROR - Job failed: Missing required column: close
+2026-02-27 09:25:57,840 - INFO - Job started
+2026-02-27 09:25:57,841 - INFO - Config validated: seed=42, window=5, version=v1
+2026-02-27 09:25:57,853 - ERROR - Job failed: Missing required column: close
+2026-02-27 09:29:08,484 - INFO - Job started
+2026-02-27 09:29:08,485 - INFO - Config validated: seed=42, window=5, version=v1
+2026-02-27 09:29:08,508 - ERROR - Job failed: Missing required column: close
+2026-02-27 09:31:13,875 - INFO - Job started
+2026-02-27 09:31:13,875 - INFO - Config validated: seed=42, window=5, version=v1
+2026-02-27 09:31:13,885 - ERROR - Job failed: Length mismatch: Expected axis has 1 elements, new values have 7 elements
+2026-02-27 09:34:44,202 - INFO - Job started
+2026-02-27 09:34:44,203 - INFO - Config validated: seed=42, window=5, version=v1
+2026-02-27 09:34:44,214 - ERROR - Job failed: Length mismatch: Expected axis has 7 elements, new values have 1 elements
+2026-02-27 09:36:17,359 - INFO - Job started
+2026-02-27 09:36:17,360 - INFO - Config validated: seed=42, window=5, version=v1
+2026-02-27 09:36:17,371 - ERROR - Job failed: Length mismatch: Expected axis has 7 elements, new values have 1 elements
+2026-02-27 09:39:05,079 - INFO - Job started
+2026-02-27 09:39:05,080 - INFO - Config validated: seed=42, window=5, version=v1
+2026-02-27 09:39:05,091 - INFO - Rows loaded: 10000
+2026-02-27 09:39:05,091 - INFO - Computing rolling mean
+2026-02-27 09:39:05,093 - INFO - Generating signal
+2026-02-27 09:39:05,095 - INFO - Metrics summary: {'version': 'v1', 'rows_processed': 10000, 'metric': 'signal_rate', 'value': 0.4991, 'latency_ms': 15, 'seed': 42, 'status': 'success'}
+2026-02-27 09:39:05,095 - INFO - Job completed successfully
